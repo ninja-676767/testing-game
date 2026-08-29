@@ -1,0 +1,77 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  background:#0d1117;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:'Courier New', monospace;
+  padding:16px;
+}
+
+.game-wrap {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+}
+
+.hud {
+  width:640px;
+  max-width:100%;
+  display:flex;
+  justify-content:space-between;
+  background:#1a2233;
+  color:#ffd166;
+  padding:10px 20px;
+  border-radius:8px 8px 0 0;
+  font-weight:bold;
+  font-size:14px;
+  text-align:center;
+}
+
+canvas {
+  background:#5cc8ff;
+  display:block;
+  max-width:100%;
+  image-rendering:pixelated;
+  border-radius:0 0 8px 8px;
+  box-shadow:0 8px 24px rgba(0,0,0,0.5);
+}
+
+.instructions {
+  color:#9aa5b1;
+  font-size:13px;
+  text-align:center;
+}
+
+.overlay {
+  position:absolute;
+  top:50%; left:50%;
+  transform:translate(-50%,-50%);
+  background:#1a2233;
+  color:#fff;
+  padding:32px 40px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.6);
+}
+
+.hidden { display:none; }
+
+.overlay h2 { margin-bottom:12px; color:#ffd166; }
+.overlay p { margin-bottom:16px; }
+
+.overlay button {
+  background:#ff6b6b;
+  border:none;
+  color:#fff;
+  padding:10px 24px;
+  border-radius:20px;
+  font-size:15px;
+  cursor:pointer;
+  font-family:inherit;
+}
+
+.overlay button:hover { background:#e85555; }
